@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Download Cyber Drift — Latest Release</title>
-  <meta name="description" content="Download the latest release of Cyber Drift or play online instantly.">
+  <title>Downloading Cyber Drift...</title>
+  <meta name="description" content="Direct download for the latest live build of Cyber Drift.">
   <meta name="theme-color" content="#08090c">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
@@ -15,47 +15,49 @@
       height: auto;
       min-height: 100vh;
       min-height: 100dvh;
-      padding: 28px 16px 40px;
+      padding: 24px 16px;
       align-items: center;
+      justify-content: center;
     }
 
     .dl-shell {
       width: 100%;
-      max-width: 520px;
+      max-width: 440px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .dl-card {
-      background: rgba(15, 19, 26, 0.94);
+      background: rgba(15, 19, 26, 0.96);
       border: 1px solid var(--line-strong);
       border-top: 2px solid var(--amber);
-      padding: 22px 20px;
+      padding: 24px 20px;
       clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+      text-align: center;
     }
 
     .dl-brand {
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 14px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--line-dim);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
+      text-align: left;
     }
 
     .dl-icon {
-      width: 56px;
-      height: 56px;
+      width: 52px;
+      height: 52px;
       border: 1px solid var(--line-strong);
       flex-shrink: 0;
     }
 
     .dl-title {
       font-family: var(--font-display);
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 800;
-      letter-spacing: 2.5px;
+      letter-spacing: 2.2px;
       line-height: 1.05;
       text-transform: uppercase;
       color: var(--ink-primary);
@@ -68,59 +70,51 @@
     .dl-kicker {
       font-family: var(--font-mono);
       font-size: 10px;
-      letter-spacing: 1.4px;
+      letter-spacing: 1.3px;
       color: var(--mint);
-      margin-top: 4px;
+      margin-top: 3px;
       text-transform: uppercase;
     }
 
-    .release-meta {
+    .status-box {
       background: var(--bg-void);
       border: 1px solid var(--line-dim);
       border-left: 3px solid var(--mint);
-      padding: 12px 14px;
+      padding: 14px;
       margin-bottom: 16px;
+      text-align: left;
     }
 
-    .release-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
+    .status-title {
       font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--ink-secondary);
-      padding: 4px 0;
-    }
-
-    .release-row strong {
-      color: var(--ink-primary);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .release-badge {
-      display: inline-block;
-      padding: 2px 7px;
-      font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.8px;
-      color: #090b0f;
-      background: var(--mint);
+      color: var(--ink-primary);
       text-transform: uppercase;
+      margin-bottom: 4px;
     }
 
-    .release-notes {
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px solid var(--line-dim);
+    .status-sub {
       font-family: var(--font-mono);
       font-size: 10.5px;
-      line-height: 1.55;
       color: var(--ink-secondary);
-      white-space: pre-wrap;
-      max-height: 160px;
-      overflow-y: auto;
+      line-height: 1.45;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--bg-elevated);
+      margin-top: 12px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 20%;
+      background: var(--mint);
+      transition: width 0.35s ease;
     }
 
     .dl-actions {
@@ -130,283 +124,163 @@
     }
 
     .dl-actions .btn,
-    .dl-actions .btn-download-game,
     .dl-actions .btn-secondary {
       width: 100%;
       margin-top: 0;
       text-decoration: none;
     }
 
-    .dl-split {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .dl-share-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--line-dim);
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .dl-share-label {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      color: var(--amber);
-      text-transform: uppercase;
-    }
-
-    .dl-url-row {
-      display: flex;
-      gap: 8px;
-      align-items: stretch;
-    }
-
-    .dl-url-input {
-      flex: 1;
-      min-width: 0;
-      background: var(--bg-void);
-      border: 1px solid var(--line-strong);
-      color: var(--ink-primary);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      padding: 8px 10px;
-      user-select: text;
-      -webkit-user-select: text;
-    }
-
-    .dl-copy-btn {
-      flex-shrink: 0;
-      padding: 8px 14px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--amber);
-      color: var(--amber);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.9px;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-
-    .dl-copy-btn:hover {
-      background: var(--amber-dim);
-    }
-
-    .dl-features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .dl-feature {
-      background: var(--bg-panel);
-      border: 1px solid var(--line-dim);
-      padding: 10px 12px;
-      font-family: var(--font-mono);
-      font-size: 10px;
-      color: var(--ink-secondary);
-      line-height: 1.4;
-    }
-
-    .dl-feature strong {
-      display: block;
-      color: var(--ink-primary);
-      font-size: 10.5px;
-      letter-spacing: 0.6px;
-      margin-bottom: 2px;
-      text-transform: uppercase;
-    }
-
-    .dl-footer {
+    .dl-note {
       text-align: center;
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 9.5px;
       color: var(--ink-muted);
-      letter-spacing: 0.8px;
-    }
-
-    .dl-footer a {
-      color: var(--ink-secondary);
-      text-decoration: none;
-      border-bottom: 1px solid var(--line-dim);
-    }
-
-    @media (max-width: 420px) {
-      .dl-split,
-      .dl-features {
-        grid-template-columns: 1fr;
-      }
+      letter-spacing: 0.6px;
+      line-height: 1.5;
     }
   </style>
 </head>
 <body>
-  <main class="dl-shell" aria-label="Cyber Drift Download Page">
+  <main class="dl-shell" aria-label="Cyber Drift Direct Downloader">
     <section class="dl-card">
       <div class="dl-brand">
         <img src="./icon-192.png" alt="Cyber Drift icon" class="dl-icon">
         <div>
           <h1 class="dl-title">CYBER <span>DRIFT</span></h1>
-          <div class="dl-kicker">Official Release &amp; Web Build</div>
+          <div class="dl-kicker">Direct Game Downloader</div>
         </div>
       </div>
 
-      <div class="release-meta" id="release-box" aria-live="polite">
-        <div class="release-row">
-          <span>Status</span>
-          <span class="release-badge" id="release-tag">CHECKING...</span>
+      <div class="status-box" aria-live="polite">
+        <div class="status-title" id="status-title">Preparing Latest Build...</div>
+        <div class="status-sub" id="status-sub">
+          Packaging the current live game file (cyber-drift.html). Your download will begin automatically.
         </div>
-        <div class="release-row">
-          <span>Updated</span>
-          <strong id="release-date">—</strong>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
         </div>
-        <div class="release-row">
-          <span>Package</span>
-          <strong id="release-asset">main branch ZIP</strong>
-        </div>
-        <div class="release-notes hidden" id="release-notes"></div>
       </div>
 
       <div class="dl-actions">
-        <a id="primary-dl-btn" class="btn" href="https://github.com/Sameed979/cyber-drift/archive/refs/heads/main.zip" download>
+        <button id="retry-dl-btn" class="btn" type="button">
           <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16"/>
           </svg>
-          <span id="primary-dl-label">Download Latest Build (.ZIP)</span>
+          <span>Download Again</span>
+        </button>
+
+        <a id="return-game-link" class="btn-secondary" href="./index.html">
+          Return to Game Now
         </a>
-
-        <a class="btn-download-game" href="./index.html">
-          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" aria-hidden="true">
-            <polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none"/>
-          </svg>
-          <span>Play Online (Offline PWA)</span>
-        </a>
-
-        <div class="dl-split">
-          <a class="btn-secondary" href="https://github.com/Sameed979/cyber-drift/releases" target="_blank" rel="noopener">
-            All Releases
-          </a>
-          <a class="btn-secondary" href="https://github.com/Sameed979/cyber-drift" target="_blank" rel="noopener">
-            Source Repo
-          </a>
-        </div>
       </div>
     </section>
 
-    <section class="dl-share-box" aria-label="Share Download Link">
-      <div class="dl-share-label">Permanent Share Link</div>
-      <div class="dl-url-row">
-        <input id="share-url-input" class="dl-url-input" type="text" readonly value="https://sameed979.github.io/cyber-drift/download.html" aria-label="Download page URL">
-        <button id="copy-link-btn" class="dl-copy-btn" type="button">Copy</button>
-      </div>
-    </section>
-
-    <section class="dl-features" aria-label="Build Highlights">
-      <div class="dl-feature">
-        <strong>10 Soundtracks</strong>
-        Dark-synth noir plus acid EBM, ambient, outrun, half-time bass, and DnB.
-      </div>
-      <div class="dl-feature">
-        <strong>2 GB RAM Lite Mode</strong>
-        Auto-detected low-memory fallback with a manual toggle in Config.
-      </div>
-      <div class="dl-feature">
-        <strong>Offline PWA</strong>
-        Install to mobile or desktop home screen and play without internet.
-      </div>
-      <div class="dl-feature">
-        <strong>Controls</strong>
-        Touch drag, WASD / Arrows, Space to fire, and Gamepad API support.
-      </div>
-    </section>
-
-    <footer class="dl-footer">
-      Hosted on GitHub Pages • <a href="./index.html">Launch Game</a>
-    </footer>
+    <div class="dl-note">
+      Always packages the latest live build from this site — no old release zips.<br>
+      If your browser blocked auto-download, tap <strong>Download Again</strong>.
+    </div>
   </main>
 
   <script>
     (function () {
-      const REPO = 'Sameed979/cyber-drift';
-      const FALLBACK_ZIP = `https://github.com/${REPO}/archive/refs/heads/main.zip`;
+      const statusTitle = document.getElementById('status-title');
+      const statusSub = document.getElementById('status-sub');
+      const progressFill = document.getElementById('progress-fill');
+      const retryBtn = document.getElementById('retry-dl-btn');
+      const returnLink = document.getElementById('return-game-link');
 
-      const tagEl = document.getElementById('release-tag');
-      const dateEl = document.getElementById('release-date');
-      const assetEl = document.getElementById('release-asset');
-      const notesEl = document.getElementById('release-notes');
-      const dlBtn = document.getElementById('primary-dl-btn');
-      const dlLabel = document.getElementById('primary-dl-label');
-      const shareInput = document.getElementById('share-url-input');
-      const copyBtn = document.getElementById('copy-link-btn');
+      let redirectTimer = null;
+      let countdownTimer = null;
+      let redirectCancelled = false;
 
-      if (window.location.protocol.startsWith('http')) {
-        shareInput.value = window.location.href;
+      function cancelRedirect() {
+        redirectCancelled = true;
+        if (redirectTimer) clearTimeout(redirectTimer);
+        if (countdownTimer) clearInterval(countdownTimer);
       }
 
-      copyBtn.addEventListener('click', async () => {
+      async function buildAndDownload() {
+        statusTitle.textContent = 'Building Latest Copy...';
+        statusSub.textContent = 'Bundling index.html, styles.css, and game.js into a single offline file.';
+        progressFill.style.width = '40%';
+
         try {
-          await navigator.clipboard.writeText(shareInput.value);
-          copyBtn.textContent = 'Copied';
+          const [htmlRes, cssRes, jsRes] = await Promise.all([
+            fetch('./index.html', { cache: 'no-store' }),
+            fetch('./styles.css', { cache: 'no-store' }),
+            fetch('./game.js', { cache: 'no-store' })
+          ]);
+
+          if (!htmlRes.ok || !cssRes.ok || !jsRes.ok) {
+            throw new Error('Could not fetch latest game files');
+          }
+
+          progressFill.style.width = '75%';
+          const [rawHtml, rawCss, rawJs] = await Promise.all([
+            htmlRes.text(),
+            cssRes.text(),
+            jsRes.text()
+          ]);
+
+          const standaloneHtml = rawHtml
+            .replace('<link rel="stylesheet" href="styles.css">', `<style>\n${rawCss}\n</style>`)
+            .replace('<script src="game.js" defer></script>', `<script>\n${rawJs}\n</script>`);
+
+          const blob = new Blob([standaloneHtml], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'cyber-drift.html';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
+
+          progressFill.style.width = '100%';
+          statusTitle.textContent = 'Download Started';
+
+          // Give mobile/desktop browsers ~2s to commit the Blob download before redirecting back
+          if (!redirectCancelled) {
+            let secs = 2;
+            statusSub.textContent = `Saved as cyber-drift.html. Returning to game in ${secs}s...`;
+            countdownTimer = setInterval(() => {
+              secs--;
+              if (secs > 0 && !redirectCancelled) {
+                statusSub.textContent = `Saved as cyber-drift.html. Returning to game in ${secs}s...`;
+              } else {
+                clearInterval(countdownTimer);
+              }
+            }, 1000);
+
+            redirectTimer = setTimeout(() => {
+              if (!redirectCancelled) {
+                window.location.replace('./index.html');
+              }
+            }, 2200);
+          } else {
+            statusSub.textContent = 'Saved as cyber-drift.html. Tap "Return to Game Now" when ready.';
+          }
         } catch (err) {
-          shareInput.select();
-          document.execCommand('copy');
-          copyBtn.textContent = 'Copied';
+          progressFill.style.width = '0%';
+          progressFill.style.background = 'var(--vermilion)';
+          statusTitle.textContent = 'Auto-Download Failed';
+          statusSub.textContent = 'Tap "Download Again" or launch the game directly from this site.';
         }
-        setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1800);
+      }
+
+      retryBtn.addEventListener('click', () => {
+        cancelRedirect();
+        progressFill.style.background = 'var(--mint)';
+        buildAndDownload();
       });
 
-      function formatSize(bytes) {
-        if (!bytes) return '';
-        if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
-        return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
-      }
+      returnLink.addEventListener('click', () => {
+        cancelRedirect();
+      });
 
-      async function loadLatestRelease() {
-        try {
-          const res = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
-            headers: { 'Accept': 'application/vnd.github+json' }
-          });
-          if (!res.ok) throw new Error('No published release');
-          const rel = await res.json();
-
-          tagEl.textContent = rel.tag_name || rel.name || 'LATEST';
-          dateEl.textContent = rel.published_at
-            ? new Date(rel.published_at).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
-            : 'Latest';
-
-          const assets = Array.isArray(rel.assets) ? rel.assets : [];
-          const preferred = assets.find((a) => /\.zip$/i.test(a.name)) || assets[0];
-
-          if (preferred && preferred.browser_download_url) {
-            dlBtn.href = preferred.browser_download_url;
-            assetEl.textContent = `${preferred.name}${preferred.size ? ' (' + formatSize(preferred.size) + ')' : ''}`;
-            dlLabel.textContent = `Download ${rel.tag_name || 'Latest'} (${preferred.name.split('.').pop().toUpperCase()})`;
-          } else {
-            dlBtn.href = rel.zipball_url || FALLBACK_ZIP;
-            assetEl.textContent = `${rel.tag_name || 'Latest'} source ZIP`;
-            dlLabel.textContent = `Download ${rel.tag_name || 'Latest'} (.ZIP)`;
-          }
-
-          if (rel.body && rel.body.trim()) {
-            notesEl.textContent = rel.body.trim();
-            notesEl.classList.remove('hidden');
-          }
-        } catch (err) {
-          // Graceful fallback to the latest main branch zip
-          tagEl.textContent = 'LIVE (MAIN)';
-          dateEl.textContent = 'Always latest';
-          assetEl.textContent = 'cyber-drift-main.zip';
-          dlBtn.href = FALLBACK_ZIP;
-          dlLabel.textContent = 'Download Latest Build (.ZIP)';
-        }
-      }
-
-      loadLatestRelease();
+      // Kick off direct download automatically as soon as the page loads
+      buildAndDownload();
     })();
   </script>
 </body>
