@@ -1,13 +1,14 @@
 {
-  "name": "Cyber Drift: Neon Dodge & Alien Bosses",
+  "id": "./",
+  "name": "Cyber Drift: Tactical Space Shooter",
   "short_name": "Cyber Drift",
-  "description": "Retro neon space shooter with minion waves, alien bosses, upgrades, and synthwave soundtrack.",
+  "description": "Offline-capable arcade space shooter with minion waves, alien bosses, ship hangar upgrades, and synthwave audio.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#05050d",
-  "theme_color": "#00f0ff",
+  "background_color": "#08090c",
+  "theme_color": "#08090c",
   "categories": [
     "games",
     "arcade"
@@ -30,6 +31,19 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Play Now",
+      "short_name": "Play",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
